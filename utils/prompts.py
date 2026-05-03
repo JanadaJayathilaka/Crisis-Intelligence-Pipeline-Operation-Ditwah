@@ -73,7 +73,19 @@ PROMPTS: Dict[str, PromptsSpec] = {
             "Keep reasoning concise; avoid unnecessary prose.\n"
         ),
         temperature="${temperature}",
-        max_tokens=4096,  # High limit to accommodate reasoning model "thinking" tokens
+        max_tokens=4096,  
+    ),
+     "tot_reasoning.v1": PromptsSpec(
+        id="tot_reasoning.v1",
+        purpose="Tree-of-thought branching with self-consistency",
+        template=(
+            "You are ${role}. Explore ${branches} distinct solution paths to the problem below.\n"
+            "Problem: ${problem}\n\n"
+            "For each path, provide: Hypothesis → Steps → Intermediate check.\n"
+            "After exploring, select the best path and provide the final 'Answer:'.\n"
+        ),
+        temperature=0.5,
+        max_tokens=4096, 
     ),
 }
 

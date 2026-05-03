@@ -1,0 +1,5 @@
+Incident 1 | Location: Kelaniya | Age: 70 | Need: Rescue | Urgency: High | Description: Elderly person trapped in flooded house, water level rising rapidly
+
+Incident 2 | Location: Gampaha | Age: 35 | Need: Insulin/Medicine | Urgency: Medium | Description: Diabetic patient running out of insulin, condition worsening
+
+Incident 3 | Location: Ja-Ela | Age: 4 | Need: Rescue | Urgency: High | Description: Child stranded with family on rooftop, strong currents nearby
